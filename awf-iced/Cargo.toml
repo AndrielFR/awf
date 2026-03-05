@@ -1,0 +1,15 @@
+[package]
+name = "awf-iced"
+description = "Iced toolkit adapter for Andriel's Widget Framework"
+
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+edition.workspace = true
+repository.workspace = true
+
+[dependencies]
+awf = { path = "../awf" }
+
+iced = "0.14"
+futures.workspace = true

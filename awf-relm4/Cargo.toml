@@ -1,0 +1,15 @@
+[package]
+name = "awf-relm4"
+description = "Relm4 toolkit adapter for Andriel's Widget Framework"
+
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+awf = { path = "../awf" }
+
+relm4 = "0.10"
+futures.workspace = true
